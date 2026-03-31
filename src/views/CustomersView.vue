@@ -74,11 +74,6 @@ onMounted(() => {
         <h2 class="fw-bold mb-0 text-dark">Customers</h2>
         <p class="text-muted mb-0">Manage and view your user base</p>
       </div>
-      <div class="col-md-auto">
-        <button class="btn btn-primary shadow-sm card-hover">
-          <i class="bi bi-person-plus-fill me-2"></i>New Customer
-        </button>
-      </div>
     </div>
 
     <!-- Toolbar -->
