@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+// Variables
+$font-family-sans-serif: 'Inter', sans-serif;
+$primary: #0d9488; // Teal
+$slate-bg: #f1f5f9;
+$teal-gradient: linear-gradient(135deg, #0d9488, #14b8a6);
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+// Custom Utilities for Premium SaaS look
+body {
+  background-color: #f8fafc;
+  color: #334155;
+}
+
+// Interactive Cards
+.card {
+  border: none;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+  
+  &-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08); // shadow on hover
+  }
+}
+
+// Glassmorphism
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+// Chat Bubbles
+.chat-bubble {
+  max-width: 80%;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  position: relative;
+  
+  &.customer {
+    background-color: $slate-bg;
+    color: #334155;
+    border-bottom-left-radius: 0.25rem;
+    align-self: flex-start;
+  }
+  
+  &.agent {
+    background: $teal-gradient;
+    color: white;
+    border-bottom-right-radius: 0.25rem;
+    align-self: flex-end;
+  }
+
+  .timestamp {
+    font-size: 0.75rem;
+    opacity: 0.8;
+    margin-top: 0.5rem;
+    display: block;
+    text-align: right;
+  }
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+}
+
+// Force light text on primary elements
+.btn-primary {
+  color: #ffffff !important;
+  
+  &:hover, &:focus, &:active {
+    color: #ffffff !important;
+  }
+}
