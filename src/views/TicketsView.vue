@@ -94,7 +94,6 @@ watch(() => route.params.id, (newId) => {
       <div class="col-md-4 col-lg-3 border-end bg-white d-flex flex-column h-100 shadow-sm" style="z-index: 2;">
         <div class="p-3 border-bottom d-flex justify-content-between align-items-center">
           <h5 class="mb-0 fw-bold">Inbox</h5>
-          <button class="btn btn-sm btn-light border" title="Filter"><i class="bi bi-funnel"></i></button>
         </div>
         
         <div class="flex-grow-1 overflow-auto bg-light">
@@ -149,8 +148,7 @@ watch(() => route.params.id, (newId) => {
               </div>
             </div>
             <div>
-              <button class="btn btn-outline-secondary btn-sm me-2"><i class="bi bi-three-dots"></i></button>
-              <button class="btn btn-success btn-sm shadow-sm"><i class="bi bi-check-lg me-1"></i>Resolve</button>
+              <!-- Future actions can go here -->
             </div>
           </div>
 
@@ -164,21 +162,6 @@ watch(() => route.params.id, (newId) => {
              >
                <div class="message-content fw-medium">{{ msg.content }}</div>
                <span class="timestamp">{{ formatDate(msg.created_at) }}</span>
-             </div>
-          </div>
-          
-          <!-- Reply Input -->
-          <div class="p-3 border-top bg-light">
-             <div class="input-group dropup shadow-sm rounded">
-               <button class="btn btn-outline-secondary dropdown-toggle border-end-0 bg-white" type="button" data-bs-toggle="dropdown" aria-expanded="false">
-                 <i class="bi bi-stars text-primary"></i> AI
-               </button>
-               <ul class="dropdown-menu shadow">
-                 <li><a class="dropdown-item" href="#">Draft with AI</a></li>
-                 <li><a class="dropdown-item" href="#">Summarize Ticket</a></li>
-               </ul>
-               <input type="text" class="form-control border-start-0 py-2" placeholder="Type your reply...">
-               <button class="btn btn-primary px-4" type="button"><i class="bi bi-send-fill mt-1 d-inline-block"></i> Send</button>
              </div>
           </div>
         </template>
