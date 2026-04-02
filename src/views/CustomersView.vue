@@ -87,8 +87,7 @@ onMounted(() => {
             </div>
           </div>
           <div class="col-md-8 d-flex justify-content-md-end">
-            <button class="btn btn-outline-secondary me-2"><i class="bi bi-cloud-download me-2"></i>Export</button>
-            <button class="btn btn-outline-secondary"><i class="bi bi-filter me-2"></i>Filters</button>
+            <!-- Future toolbar actions -->
           </div>
         </div>
       </div>
@@ -109,19 +108,18 @@ onMounted(() => {
               <th scope="col" class="py-3 px-4" style="cursor: pointer" @click="sortBy('tickets_count')">
                 Tickets <i class="bi" :class="sortKey === 'tickets_count' ? (sortDesc ? 'bi-sort-numeric-down-alt text-dark' : 'bi-sort-numeric-down text-dark') : 'bi-arrow-down-up opacity-25'"></i>
               </th>
-              <th scope="col" class="py-3 px-4 text-end">Actions</th>
             </tr>
           </thead>
           <tbody>
             <tr v-if="isLoading">
-              <td colspan="4" class="text-center py-5">
+              <td colspan="3" class="text-center py-5">
                 <div class="spinner-border text-primary" role="status">
                   <span class="visually-hidden">Loading...</span>
                 </div>
               </td>
             </tr>
             <tr v-else-if="filteredAndSortedCustomers.length === 0">
-              <td colspan="4" class="text-center py-5 text-muted">
+              <td colspan="3" class="text-center py-5 text-muted">
                 <i class="bi bi-people fs-2 mb-2 d-block text-secondary"></i>
                 <p class="mb-0">No customers found.</p>
               </td>
@@ -136,10 +134,6 @@ onMounted(() => {
               <td class="py-3 px-4 text-secondary">{{ customer.email }}</td>
               <td class="py-3 px-4">
                 <span class="badge bg-light text-dark border">{{ customer.tickets_count }} Tickets</span>
-              </td>
-              <td class="py-3 px-4 text-end">
-                <button class="btn btn-sm btn-light border me-2" title="View Profile"><i class="bi bi-person"></i></button>
-                <button class="btn btn-sm btn-light border text-danger" title="Delete"><i class="bi bi-trash"></i></button>
               </td>
             </tr>
           </tbody>
