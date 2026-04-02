@@ -21,11 +21,7 @@ const logout = () => {
       </a>
       <hr>
       <ul class="nav nav-pills flex-column mb-auto gap-2">
-        <li class="nav-item">
-          <router-link :to="{ name: 'dashboard' }" class="nav-link text-dark d-flex align-items-center sidebar-link" active-class="active bg-primary text-white shadow-sm">
-            <i class="bi bi-house-door me-2"></i> Dashboard
-          </router-link>
-        </li>
+
         <li>
           <router-link :to="{ name: 'tickets' }" class="nav-link text-dark d-flex align-items-center sidebar-link" active-class="active bg-primary text-white shadow-sm">
             <i class="bi bi-ticket-detailed me-2"></i> Tickets
@@ -54,8 +50,7 @@ const logout = () => {
           <strong>{{ authStore.user?.name || 'Agent' }}</strong>
         </a>
         <ul class="dropdown-menu dropdown-menu-dark text-small shadow" aria-labelledby="dropdownUser1">
-          <li><a class="dropdown-item" href="#">Profile</a></li>
-          <li><hr class="dropdown-divider"></li>
+
           <li><a class="dropdown-item" href="#" @click.prevent="logout">Sign out</a></li>
         </ul>
       </div>
@@ -67,12 +62,7 @@ const logout = () => {
       <header class="p-3 bg-white border-bottom shadow-sm d-flex justify-content-between align-items-center" style="z-index: 5;">
         <h5 class="mb-0 fw-semibold text-secondary">{{ authStore.tenant?.name || 'Acme Corp Tenant' }} Workspace</h5>
         <div class="d-flex align-items-center">
-          <button class="btn btn-outline-secondary btn-sm position-relative me-3">
-             <i class="bi bi-bell"></i>
-             <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle">
-                <span class="visually-hidden">New alerts</span>
-              </span>
-          </button>
+
           <span class="fw-medium text-dark">{{ authStore.user?.name || 'John Doe' }}</span>
         </div>
       </header>
